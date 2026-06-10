@@ -35,11 +35,23 @@ public static int calculate(String operation, int num1, int num2) {
             return divide(num1, num2);
         default:
             throw new IllegalArgumentException("Operación no soportada");
+    public static int calculate(String operation, int num1, int num2) {
+        switch (operation) {
+            case "multiplica":
+                return multiplica(num1, num2);
+            case "suma":
+                return suma(num1, num2);
+            default:
+                throw new IllegalArgumentException("Operación no soportada");
+        }
     }
 }
 
     public static int multiplica(int num1, int num2) {
         return num1 * num2;
+    }
+    public static int suma(int num1, int num2) {
+    return num1 + num2;
     }
 
     public static int divideE(int num1, int num2) {
